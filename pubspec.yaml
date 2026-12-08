@@ -1,0 +1,51 @@
+
+name: event_management
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.5.0
+  cupertino_icons: ^1.0.8
+  video_player: ^2.10.0
+
+  # Firebase
+  firebase_core: ^4.15.0
+  firebase_auth: ^6.7.0
+  cloud_firestore: ^6.10.0
+  firebase_storage: ^13.6.0
+
+  # QR Code and Image Picker
+  qr_flutter: ^4.1.0
+  image_picker: ^1.2.4
+
+  # Receipt and Entry Pass PDF
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  google_fonts: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/videos/splash_video.mp4
+    - assets/images/login_background.png
+    - assets/images/music_event.jpeg
+    - assets/images/academic_event.jpeg
+    - assets/images/sports_event.jpeg
+    - assets/images/cultural_event.jpeg
+    - assets/images/technical_event.jpeg
+    - assets/images/evercrest_hero_1.png
+    - assets/images/evercrest_hero_2.png

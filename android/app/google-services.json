@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "544732285916",
+    "project_id": "evercrest-event-management",
+    "storage_bucket": "evercrest-event-management.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:544732285916:android:23eeff7dab35799a721d19",
+        "android_client_info": {
+          "package_name": "com.example.event_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAfTYevFLIfC14G1b050y_njbDeC2rb3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
